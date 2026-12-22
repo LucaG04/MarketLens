@@ -1,0 +1,5 @@
+#dépendances du dashboard et du reporting
+-r requirements-launch.txt
+
+#bibliothèque de téléchargement des cotations
+yfinance>=1.9,<2

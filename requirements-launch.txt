@@ -1,0 +1,12 @@
+numpy>=2.0,<3
+pandas>=2.2,<4
+scipy>=1.13,<2
+statsmodels>=0.15,<0.16
+SQLAlchemy>=2.0,<3
+psycopg[binary]>=3.2,<4
+python-dotenv>=1,<2
+streamlit>=1.68,<2
+plotly>=6,<8
+matplotlib>=3.9,<4
+XlsxWriter>=3.2,<4
+pypdf>=5,<7
